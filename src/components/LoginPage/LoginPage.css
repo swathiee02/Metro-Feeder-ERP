@@ -1,0 +1,97 @@
+.login-page {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+  }
+  
+  .login-page__left {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+  }
+  
+  .login-page__left::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    right: 100px;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+  }
+  
+  .login-page__left::after {
+    content: '';
+    position: absolute;
+    top: 150px;
+    left: -80px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+  }
+  
+  .login-page__branding {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    height: 100%;
+    width: 100%;
+  }
+  
+  .login-page__branding-image {
+    position: absolute;
+    top: 16px;
+    left: -75px;
+    border-radius: 16px;
+    opacity: 1;
+    object-fit: contain;
+    z-index: 1;
+    max-height: calc(100vh - 32px);
+    max-width: calc(50vw - 32px);
+    width: 720px;
+    height: 948px;
+  }
+  
+  
+  .login-page__right {
+    flex: 1;
+    background: white;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    overflow: hidden;
+  }
+  
+  @media (max-width: 1024px) {
+    .login-page {
+      flex-direction: column;
+    }
+  
+    .login-page__left {
+      min-height: 40vh;
+      padding: 40px;
+    }
+  
+    .login-page__title {
+      font-size: 64px;
+    }
+  
+    .login-page__logo-xplor {
+      font-size: 36px;
+    }
+  
+    .login-page__right {
+      padding: 40px;
+    }
+  }
+  
